@@ -1,1 +1,1 @@
-Please find the documentation [here](https://sainsburywellcomecentre.github.io/cellfinder)
+Please find the documentation [here](https://docs.brainglobe.info/cellfinder/cellfinder-introduction)
